@@ -1,0 +1,66 @@
+.lottery-slot-container {
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(to bottom right, #fffbe6, #fff3d1);
+  min-height: 100vh;
+}
+
+.lottery-slot-container h2 {
+  font-size: 2.2rem;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.lottery-slot-container p {
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.slot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  justify-content: center;
+}
+
+.slot-card {
+  background: #fff;
+  border: 2px solid #ffd700;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.slot-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.slot-card h3 {
+  font-size: 1.5rem;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.slot-card p {
+  margin: 8px 0;
+  font-size: 1rem;
+  color: #333;
+}
+
+.buy-ticket-btn {
+  background: #ffd700;
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.buy-ticket-btn:hover {
+  background: #f6c700;
+  transform: scale(1.05);
+}

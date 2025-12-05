@@ -1,0 +1,8 @@
+/* index.css minimal for demo */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+:root{--primary:#0b132b;--accent:#f9d71c;--highlight:#00c9a7;--text:#fff;--bg:#0b132b;--card:#1c2541}
+[data-theme='light']{--primary:#f3f4f6;--accent:#ffb703;--highlight:#219ebc;--text:#111;--bg:#fff;--card:#e5e7eb}
+*{box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:var(--bg);color:var(--text);margin:0}
+.container{max-width:1100px;margin:0 auto;padding:20px}
+.btn-primary{background:linear-gradient(45deg,var(--accent),#ff9800);color:#000;padding:10px 14px;border-radius:10px}

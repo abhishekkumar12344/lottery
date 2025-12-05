@@ -1,0 +1,16 @@
+/* Footer CSS placeholder */
+.site-footer {
+  background: #1f1f1f;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.9rem;
+}
+.site-footer .socials a {
+  color: #ffd700;
+  text-decoration: none;
+  margin: 0 5px;
+}
+.site-footer .socials a:hover {
+  text-decoration: underline;
+}

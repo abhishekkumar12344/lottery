@@ -1,0 +1,41 @@
+/* LotteryCard CSS placeholder */
+.lottery-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.lottery-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+.lottery-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.lottery-card .info {
+  padding: 15px;
+}
+.lottery-card .info h3 {
+  margin: 0 0 5px 0;
+  color: #1f1f1f;
+}
+.lottery-card .info p {
+  margin: 5px 0;
+  color: #333;
+}
+.btn {
+  background: #ffd700;
+  color: #1f1f1f;
+  padding: 8px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 8px;
+  transition: background 0.3s;
+}
+.btn:hover {
+  background: #e6c200;
+}

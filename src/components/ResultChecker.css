@@ -1,0 +1,39 @@
+/* ResultChecker CSS placeholder */
+.result-checker {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 500px;
+  margin: auto;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.result-checker h3 {
+  margin-bottom: 10px;
+  color: #1f1f1f;
+}
+.result-checker input {
+  width: 80%;
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+.result-checker button {
+  padding: 8px 12px;
+  margin-top: 10px;
+  background: #ffd700;
+  color: #1f1f1f;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.result-checker button:hover {
+  background: #e6c200;
+}
+.match-msg {
+  margin-top: 10px;
+  font-weight: 600;
+  color: #1f1f1f;
+}

@@ -1,0 +1,17 @@
+/* Contact page CSS placeholder */
+.contact-page {
+  padding: 40px 20px;
+  text-align: center;
+  color: #1f1f1f;
+}
+.contact-page p {
+  margin: 10px 0;
+}
+.contact-page iframe {
+  margin-top: 15px;
+  width: 100%;
+  max-width: 600px;
+  height: 300px;
+  border-radius: 12px;
+  border: none;
+}

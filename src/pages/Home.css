@@ -1,0 +1,305 @@
+/* ===== General ===== */
+.home {
+  font-family: "Poppins", sans-serif;
+  color: #222;
+  padding: 20px;
+  background: #f5f6fa;
+}
+
+h1, h2, h3 {
+  color: #0d47a1;
+  margin-bottom: 15px;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #1976d2, #42a5f5);
+  color: #fff;
+  padding: 50px 20px;
+  border-radius: 20px;
+  margin-bottom: 50px;
+}
+
+.hero-left {
+  flex: 1;
+  min-width: 280px;
+}
+
+.hero-left h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.hero-left p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+.cta-button {
+  background: #ffd700;
+  color: #222;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cta-button:hover {
+  background: #ffc107;
+  transform: translateY(-3px);
+}
+
+.hero-right {
+  flex: 1;
+  min-width: 250px;
+  display: flex;
+  justify-content: center;
+}
+
+.jackpot-box {
+  background: #fff;
+  color: #0d47a1;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  text-align: center;
+  width: 220px;
+}
+
+.jackpot-amount {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.countdown {
+  font-weight: 600;
+}
+
+/* ===== Steps ===== */
+.steps {
+  text-align: center;
+  margin: 50px 0;
+}
+
+.step-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.step-card {
+  background: #1976d2;
+  color: #fff;
+  padding: 20px 25px;
+  border-radius: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.step-card:hover {
+  transform: translateY(-5px);
+  background: #42a5f5;
+}
+
+/* ===== Ticket Preview ===== */
+.ticket-preview {
+  text-align: center;
+  margin: 50px 0;
+}
+
+.ticket-card {
+  background: linear-gradient(135deg, #ffd700, #ffca28);
+  padding: 25px;
+  border-radius: 20px;
+  display: inline-block;
+  color: #222;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+  max-width: 350px;
+  width: 100%;
+}
+
+.ticket-card:hover {
+  transform: translateY(-8px);
+}
+
+.ticket-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.ticket-numbers {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.ticket-numbers span {
+  background: #fff;
+  padding: 12px 14px;
+  border-radius: 50%;
+  min-width: 40px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.ticket-prize {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.buy-btn {
+  background: #0d47a1;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.buy-btn:hover {
+  background: #1976d2;
+  transform: scale(1.05);
+}
+
+/* ===== Winners ===== */
+.winners {
+  margin: 50px 0;
+  background: #fff3e0;
+  padding: 20px;
+  border-radius: 15px;
+  overflow: hidden;
+  font-weight: 600;
+}
+
+.winner-marquee {
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: marquee 15s linear infinite;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(100%) }
+  100% { transform: translateX(-100%) }
+}
+
+/* ===== Features ===== */
+.features {
+  text-align: center;
+  margin: 50px 0;
+}
+
+.feature-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  background: #42a5f5;
+  color: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+  flex: 1;
+  min-width: 200px;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  background: #1976d2;
+}
+
+/* ===== Testimonials ===== */
+.testimonials {
+  text-align: center;
+  margin: 50px 0;
+}
+
+.testimonial-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.testimonial-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  width: 250px;
+  text-align: center;
+}
+
+/* ===== Newsletter ===== */
+.newsletter {
+  text-align: center;
+  background: #42a5f5;
+  color: #fff;
+  padding: 40px 20px;
+  border-radius: 20px;
+}
+
+.newsletter input[type="email"] {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  margin-right: 10px;
+  width: 220px;
+  max-width: 80%;
+}
+
+.newsletter button {
+  background: #ffd700;
+  color: #222;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.newsletter button:hover {
+  background: #ffc107;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 20px;
+  }
+  .hero-left, .hero-right {
+    max-width: 100%;
+    margin-bottom: 20px;
+  }
+  .ticket-card {
+    max-width: 90%;
+  }
+  .step-cards, .feature-cards, .testimonial-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
